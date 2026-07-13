@@ -1,0 +1,79 @@
+{
+  "hero_kicker": "Homegrown Boxing Club · South Central",
+  "hero_line1": "Dedication,",
+  "hero_line2": "Hard Work",
+  "hero_accent": "+ Patience",
+  "hero_image": "assets/img/hero-community.jpg",
+  "hero_sub": "LA's homegrown boxing gym, born and raised in South Central. Great space and better people. Stop by and show some love.",
+  "hero_cta1_label": "Book Your First Round",
+  "hero_cta1_link": "classes.html#schedule",
+  "hero_cta2_label": "See The Gym",
+  "hero_cta2_link": "story.html",
+
+  "intro_kicker": "Feed Your Dog",
+  "intro_title": "We Don't Play Boxing.",
+  "intro_body1": "It's not a game. Games don't have consequences. Boxing does.",
+  "intro_body2": "Boxing is a mindset. Show up. Put in the work. Get better every day. Fall in love with the process, and the outcomes take care of themselves.",
+  "intro_body3": "Everybody has a dog in them, pushing them to fight for the life they want. Kobe called it Mamba Mentality. Nipsey called it the Marathon. Boxing is how you find your inner dog and feed it.",
+  "intro_close": "Come see us at Broadway Boxing.",
+  "intro_image": "assets/img/storefront-crew.jpg",
+  "intro_image_badge": "10730 S. Broadway",
+
+  "stats": [
+    { "value": "47", "suffix": "", "label": "Years On Broadway" },
+    { "value": "20", "suffix": "+", "label": "Classes A Week" },
+    { "value": "7", "suffix": "", "label": "Days A Week" },
+    { "value": "All", "suffix": "", "label": "Levels Welcome" }
+  ],
+
+  "classes_kicker": "Get Your Hands Right",
+  "classes_title": "Ways To Train",
+  "classes_intro": "First-timer or fighter, there's a round with your name on it. Real technique, real conditioning, coaches who've actually been in the ring.",
+
+  "culture_kicker": "Music · Sport · Culture",
+  "culture_title": "The Whole Scene",
+  "culture_body1": "Broadway is where LA's culture links up. Grammy-nominated D Smoke gets his rounds in here. G Perico reps it. Big Boy's in the building. Under one roof: the ring, the barber's chair, cold-pressed at the bar, and a stage for the nights that matter.",
+  "culture_body2": "Music, sport, and street — same block. Come box. Stay for the vibe.",
+  "culture_images": [
+    { "image": "assets/img/juice-bar.jpg" },
+    { "image": "assets/img/panel.jpg" },
+    { "image": "assets/img/barber.jpg" },
+    { "image": "assets/img/mentorship.jpg" }
+  ],
+
+  "founders_kicker": "The Crew",
+  "founders_title": "The Whole City's Behind Us",
+  "founders_intro": "This isn't a celebrity name slapped on a logo. These are the people who actually pull up — artists and champions who rep South Central and put their name on this room.",
+  "founders_image": "assets/img/founders.jpg",
+  "founders": [
+    { "name": "D Smoke", "bio": "Grammy-nominated, Inglewood-raised, and a Broadway regular for 15 years. Living proof of what this room builds." },
+    { "name": "G Perico", "bio": "South Central's own. Artist, hustler, East Side to the core — G reps Broadway everywhere he goes." },
+    { "name": "Big Boy", "bio": "LA radio royalty. If it's moving in the city, Big Boy's on it — and he's on Broadway." },
+    { "name": "David Gross", "bio": "Crenshaw native and the man who brought Broadway back. Bought the block, opened the doors, kept it in the neighborhood's hands." }
+  ],
+
+  "quote_text": "This place is a gem as much as it is a gym. It's a gold mine, a landmark, and a refuge. You can grow into the best version of yourself right here.",
+  "quote_author": "Daniel \"D Smoke\" Farris",
+
+  "creed_kicker": "The Creed",
+  "creed_headline": "",
+  "creed_sub": "",
+  "creed_cycle": [
+    "Hard times make hard men.",
+    "Hard men make easy times.",
+    "Easy times make soft men.",
+    "Soft men make hard times."
+  ],
+  "creed_punch": "Break the cycle. Boxing makes hard men.",
+
+  "membership_kicker": "No Games. Just Rates.",
+  "membership_title": "Get In The Gym",
+  "membership_intro": "Month-to-month. No contracts, no sign-up fee, no catch. Pick your lane and pull up.",
+
+  "shop_kicker": "Wear The Block",
+  "shop_title": "The Broadway Drop",
+  "shop_body": "Heavyweight blanks, satin jackets, gloves that mean it. Rep Broadway on the block and off it.",
+
+  "testimonials_kicker": "Word From The Gym",
+  "testimonials_title": "Straight From The Floor"
+}

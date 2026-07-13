@@ -1,0 +1,404 @@
+# =====================================================================
+# Broadway Boxing Gym — Content Manager configuration (Decap CMS)
+# This maps the friendly editing screens to the content/*.json files.
+# =====================================================================
+backend:
+  name: git-gateway
+  branch: main            # change if your default branch isn't "main"
+
+# Lets you test the editor locally with `npx decap-server` (optional)
+local_backend: true
+
+# Where uploaded photos are stored, and the path saved into content
+media_folder: "assets/img/uploads"
+public_folder: "assets/img/uploads"
+
+site_url: https://broadwayboxing.la
+display_url: https://broadwayboxing.la
+logo_url: /assets/img/logo.svg
+
+# Editors see a friendly summary of unsaved/edited entries
+publish_mode: simple
+
+collections:
+  # ---------------- SITE SETTINGS ----------------
+  - name: settings
+    label: "⚙️ Site Settings"
+    description: "Phone, email, address, hours, socials, footer."
+    files:
+      - name: settings
+        label: "Site Settings"
+        file: "content/settings.json"
+        fields:
+          - { label: "Brand name", name: brand_name, widget: string }
+          - { label: "Tagline", name: tagline, widget: string }
+          - { label: "Phone (shown)", name: phone_display, widget: string }
+          - { label: "Phone (dial link, e.g. +13237559016)", name: phone_link, widget: string }
+          - { label: "Email", name: email, widget: string }
+          - { label: "Address line 1", name: address_line1, widget: string }
+          - { label: "Address line 2", name: address_line2, widget: string }
+          - { label: "Map search text", name: map_query, widget: string, hint: "Full address used for the map + directions link" }
+          - { label: "Footer blurb", name: footer_blurb, widget: text }
+          - { label: "‘Free class’ button label", name: free_class_label, widget: string }
+          - label: "Opening hours"
+            name: hours
+            widget: list
+            fields:
+              - { label: "Days", name: days, widget: string }
+              - { label: "Time", name: time, widget: string }
+          - label: "Social links"
+            name: socials
+            widget: object
+            fields:
+              - { label: "Instagram", name: instagram, widget: string, required: false }
+              - { label: "YouTube", name: youtube, widget: string, required: false }
+              - { label: "TikTok", name: tiktok, widget: string, required: false }
+              - { label: "X / Twitter", name: x, widget: string, required: false }
+          - label: "Scrolling banner phrases"
+            name: marquee
+            widget: list
+            hint: "The moving text strip. One phrase per line."
+
+  # ---------------- HOME PAGE ----------------
+  - name: home
+    label: "🏠 Home Page"
+    files:
+      - name: home
+        label: "Home Page"
+        file: "content/home.json"
+        fields:
+          # --- Hero (top banner) ---
+          - { label: "Hero · small label above headline", name: hero_kicker, widget: string }
+          - { label: "Hero · headline line 1", name: hero_line1, widget: string }
+          - { label: "Hero · headline line 2", name: hero_line2, widget: string }
+          - { label: "Hero · accent word (gold)", name: hero_accent, widget: string }
+          - { label: "Hero · background photo", name: hero_image, widget: image }
+          - { label: "Hero · sub-text", name: hero_sub, widget: text }
+          - { label: "Hero · button 1 label", name: hero_cta1_label, widget: string }
+          - { label: "Hero · button 1 link", name: hero_cta1_link, widget: string }
+          - { label: "Hero · button 2 label", name: hero_cta2_label, widget: string }
+          - { label: "Hero · button 2 link", name: hero_cta2_link, widget: string }
+          # --- Intro section ---
+          - { label: "Intro · small label", name: intro_kicker, widget: string }
+          - { label: "Intro · title", name: intro_title, widget: string }
+          - { label: "Intro · paragraph 1", name: intro_body1, widget: text }
+          - { label: "Intro · paragraph 2", name: intro_body2, widget: text }
+          - { label: "Intro · paragraph 3", name: intro_body3, widget: text }
+          - { label: "Intro · closing line", name: intro_close, widget: string }
+          - { label: "Intro · photo", name: intro_image, widget: image }
+          - { label: "Intro · photo caption badge", name: intro_image_badge, widget: string }
+          # --- Stats band ---
+          - label: "Stats band"
+            name: stats
+            widget: list
+            fields:
+              - { label: "Number", name: value, widget: string }
+              - { label: "Suffix (e.g. + or K+)", name: suffix, widget: string, required: false }
+              - { label: "Label", name: label, widget: string }
+          # --- Classes section headings ---
+          - { label: "Classes · small label", name: classes_kicker, widget: string }
+          - { label: "Classes · title", name: classes_title, widget: string }
+          - { label: "Classes · intro", name: classes_intro, widget: text }
+          # --- Culture section ---
+          - { label: "Culture · small label", name: culture_kicker, widget: string }
+          - { label: "Culture · title", name: culture_title, widget: string }
+          - { label: "Culture · paragraph 1", name: culture_body1, widget: text }
+          - { label: "Culture · paragraph 2", name: culture_body2, widget: text }
+          - label: "Culture · photos (4)"
+            name: culture_images
+            widget: list
+            fields:
+              - { label: "Photo", name: image, widget: image }
+          # --- Founders section ---
+          - { label: "Founders · small label", name: founders_kicker, widget: string }
+          - { label: "Founders · title", name: founders_title, widget: string }
+          - { label: "Founders · intro", name: founders_intro, widget: text }
+          - { label: "Founders · group photo", name: founders_image, widget: image }
+          - label: "Founders · list"
+            name: founders
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - { label: "Bio", name: bio, widget: text }
+          # --- Featured quote ---
+          - { label: "Quote · text", name: quote_text, widget: text }
+          - { label: "Quote · author", name: quote_author, widget: string }
+          # --- Membership headings ---
+          - { label: "Membership · small label", name: membership_kicker, widget: string }
+          - { label: "Membership · title", name: membership_title, widget: string }
+          - { label: "Membership · intro", name: membership_intro, widget: text }
+          # --- Shop headings ---
+          - { label: "Shop · small label", name: shop_kicker, widget: string }
+          - { label: "Shop · title", name: shop_title, widget: string }
+          - { label: "Shop · body", name: shop_body, widget: text }
+          # --- Testimonials headings ---
+          - { label: "Testimonials · small label", name: testimonials_kicker, widget: string }
+          - { label: "Testimonials · title", name: testimonials_title, widget: string }
+
+  # ---------------- CLASSES ----------------
+  - name: classes
+    label: "🥊 Classes"
+    files:
+      - name: classes
+        label: "Classes"
+        file: "content/classes.json"
+        fields:
+          - { label: "Page title", name: page_title, widget: string }
+          - { label: "Page intro", name: page_intro, widget: text }
+          - { label: "Page hero photo", name: page_hero_image, widget: image }
+          - label: "Classes"
+            name: items
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Level (e.g. Beginner)", name: level, widget: string }
+              - { label: "Photo", name: image, widget: image }
+              - { label: "Description", name: desc, widget: text }
+              - { label: "Detail 1 (e.g. 50 Min)", name: meta1, widget: string, required: false }
+              - { label: "Detail 2", name: meta2, widget: string, required: false }
+              - { label: "Detail 3", name: meta3, widget: string, required: false }
+          - { label: "Coaches — small label", name: coaches_kicker, widget: string }
+          - { label: "Coaches — title", name: coaches_title, widget: string }
+          - { label: "Coaches — intro", name: coaches_intro, widget: text }
+
+  # ---------------- COACHES ----------------
+  - name: coaches
+    label: "🧑‍🏫 Coaches"
+    files:
+      - name: coaches
+        label: "Coaches"
+        file: "content/coaches.json"
+        fields:
+          - label: "Coaches"
+            name: items
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - { label: "Role", name: role, widget: string }
+              - { label: "Credentials line", name: record, widget: string }
+              - { label: "Photo (optional)", name: photo, widget: image, required: false }
+              - { label: "Initials (if no photo)", name: initials, widget: string, required: false }
+              - label: "Accent color (if no photo)"
+                name: tone
+                widget: select
+                options: ["gold", "blue", "dark"]
+                default: "gold"
+
+  # ---------------- SCHEDULE ----------------
+  - name: schedule
+    label: "📅 Schedule"
+    files:
+      - name: schedule
+        label: "Weekly Schedule"
+        file: "content/schedule.json"
+        fields:
+          - { label: "Page title", name: page_title, widget: string }
+          - { label: "Page intro", name: page_intro, widget: text }
+          - { label: "Page hero photo", name: page_hero_image, widget: image }
+          - label: "Class types (advanced — labels for each code)"
+            name: types
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "fund", name: fund, widget: object, fields: [ { label: Label, name: label, widget: string }, { label: "Tag", name: tag, widget: string, required: false } ] }
+              - { label: "rounds", name: rounds, widget: object, fields: [ { label: Label, name: label, widget: string }, { label: "Tag", name: tag, widget: string, required: false } ] }
+              - { label: "spar", name: spar, widget: object, fields: [ { label: Label, name: label, widget: string }, { label: "Tag", name: tag, widget: string, required: false } ] }
+              - { label: "youth", name: youth, widget: object, fields: [ { label: Label, name: label, widget: string }, { label: "Tag", name: tag, widget: string, required: false } ] }
+              - { label: "women", name: women, widget: object, fields: [ { label: Label, name: label, widget: string }, { label: "Tag", name: tag, widget: string, required: false } ] }
+              - { label: "strength", name: strength, widget: object, fields: [ { label: Label, name: label, widget: string }, { label: "Tag", name: tag, widget: string, required: false } ] }
+              - { label: "open", name: open, widget: object, fields: [ { label: Label, name: label, widget: string }, { label: "Tag", name: tag, widget: string, required: false } ] }
+          - label: "Week"
+            name: week
+            widget: object
+            fields:
+              - { label: "Monday", name: Mon, widget: list, collapsed: true, fields: &slotfields [ { label: "Time (e.g. 6:00)", name: t, widget: string }, { label: "AM/PM", name: ap, widget: select, options: ["AM","PM"] }, { label: "Class type", name: type, widget: select, options: ["fund","rounds","spar","youth","women","strength","open"] }, { label: "Coach", name: coach, widget: string }, { label: "Spots open", name: spots, widget: number, value_type: int, default: 12 } ] }
+              - { label: "Tuesday", name: Tue, widget: list, collapsed: true, fields: *slotfields }
+              - { label: "Wednesday", name: Wed, widget: list, collapsed: true, fields: *slotfields }
+              - { label: "Thursday", name: Thu, widget: list, collapsed: true, fields: *slotfields }
+              - { label: "Friday", name: Fri, widget: list, collapsed: true, fields: *slotfields }
+              - { label: "Saturday", name: Sat, widget: list, collapsed: true, fields: *slotfields }
+              - { label: "Sunday", name: Sun, widget: list, collapsed: true, fields: *slotfields }
+
+  # ---------------- MEMBERSHIP ----------------
+  - name: membership
+    label: "💳 Membership"
+    files:
+      - name: membership
+        label: "Membership"
+        file: "content/membership.json"
+        fields:
+          - { label: "Page hero photo", name: page_hero_image, widget: image }
+          - { label: "Page title", name: page_title, widget: string }
+          - { label: "Page intro", name: page_intro, widget: text }
+          - label: "Plans"
+            name: plans
+            widget: list
+            summary: "{{fields.name}} — ${{fields.price}}"
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - { label: "Price (number only)", name: price, widget: string }
+              - { label: "Period", name: period, widget: string, default: "/mo" }
+              - { label: "Short description", name: desc, widget: text }
+              - { label: "Highlight as ‘Most Popular’?", name: featured, widget: boolean, default: false }
+              - { label: "Features", name: features, widget: list }
+          - { label: "Drop-in price", name: dropin_price, widget: string }
+          - { label: "Drop-in description", name: dropin_desc, widget: text }
+          - { label: "Youth badge text", name: youth_label, widget: string }
+          - { label: "Youth description", name: youth_desc, widget: text }
+          - { label: "‘Includes’ small label", name: includes_kicker, widget: string }
+          - { label: "‘Includes’ title", name: includes_title, widget: string }
+          - label: "‘Includes’ cards"
+            name: includes
+            widget: list
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Body", name: body, widget: text }
+          - label: "FAQ"
+            name: faqs
+            widget: list
+            summary: "{{fields.q}}"
+            fields:
+              - { label: "Question", name: q, widget: string }
+              - { label: "Answer", name: a, widget: text }
+
+  # ---------------- PRODUCTS / SHOP ----------------
+  - name: products
+    label: "🛍️ Shop / Products"
+    files:
+      - name: products
+        label: "Shop"
+        file: "content/products.json"
+        fields:
+          - { label: "Page hero photo", name: page_hero_image, widget: image }
+          - { label: "Page title", name: page_title, widget: string }
+          - { label: "Page intro", name: page_intro, widget: text }
+          - label: "Products"
+            name: items
+            widget: list
+            summary: "{{fields.name}} — ${{fields.price}}"
+            fields:
+              - { label: "ID (no spaces, unique)", name: id, widget: string }
+              - { label: "Name", name: name, widget: string }
+              - label: "Category"
+                name: cat
+                widget: select
+                options: ["Apparel", "Headwear", "Gear", "Gift"]
+              - { label: "Price (number)", name: price, widget: number, value_type: int, default: 40 }
+              - { label: "Badge (e.g. New, Best Seller)", name: badge, widget: string, required: false }
+              - { label: "Sizes", name: sizes, widget: list, default: ["S","M","L","XL"] }
+              - { label: "Slogan on the tee (optional — prints across the chest)", name: slogan, widget: string, required: false }
+              - { label: "Real photo (optional — overrides the mockup)", name: photo, widget: image, required: false }
+              - label: "Mockup shape (if no photo)"
+                name: shape
+                widget: select
+                options: ["tee","hoodie","jacket","cap","beanie","wraps","gloves","shorts","bag","giftcard"]
+                default: "tee"
+              - { label: "Mockup body color", name: body, widget: string, default: "ink", hint: "ink, blue, red, gold, bone — or a hex like #1c2a5e" }
+              - { label: "Mockup accent color", name: accent, widget: string, default: "gold" }
+
+  # ---------------- TESTIMONIALS ----------------
+  - name: testimonials
+    label: "⭐ Testimonials"
+    files:
+      - name: testimonials
+        label: "Testimonials"
+        file: "content/testimonials.json"
+        fields:
+          - label: "Testimonials"
+            name: items
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Quote", name: quote, widget: text }
+              - { label: "Name", name: name, widget: string }
+              - { label: "Detail (e.g. Member, 2 yrs)", name: detail, widget: string }
+
+  # ---------------- STORY PAGE ----------------
+  - name: story
+    label: "📖 The Gym (Story)"
+    files:
+      - name: story
+        label: "Story Page"
+        file: "content/story.json"
+        fields:
+          - { label: "Hero photo", name: hero_image, widget: image }
+          - { label: "Hero title line 1", name: hero_title_line1, widget: string }
+          - { label: "Hero title line 2", name: hero_title_line2, widget: string }
+          - { label: "Hero intro", name: hero_intro, widget: text }
+          - { label: "East Side — small label", name: eastside_kicker, widget: string }
+          - { label: "East Side — title", name: eastside_title, widget: string }
+          - { label: "East Side — paragraph 1", name: eastside_body1, widget: text }
+          - { label: "East Side — paragraph 2", name: eastside_body2, widget: text }
+          - { label: "East Side — photo", name: eastside_image, widget: image }
+          - { label: "Mecca — small label", name: mecca_kicker, widget: string }
+          - { label: "Mecca — title", name: mecca_title, widget: string }
+          - { label: "Mecca — paragraph 1", name: mecca_body1, widget: text }
+          - { label: "Mecca — paragraph 2", name: mecca_body2, widget: text }
+          - { label: "Mecca — photo", name: mecca_image, widget: image }
+          - { label: "Vision — small label", name: vision_kicker, widget: string }
+          - { label: "Vision — title", name: vision_title, widget: string }
+          - { label: "Vision — intro", name: vision_intro, widget: text }
+          - label: "Vision cards"
+            name: vision_cards
+            widget: list
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Body", name: body, widget: text }
+          - { label: "Founders — small label", name: founders_kicker, widget: string }
+          - { label: "Founders — title", name: founders_title, widget: string }
+          - { label: "Founders — intro", name: founders_intro, widget: text }
+          - { label: "Founders — group photo", name: founders_image, widget: image }
+          - label: "Founders"
+            name: founders
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - { label: "Role line", name: role, widget: string }
+              - { label: "Bio", name: bio, widget: text }
+          - { label: "Property — small label", name: property_kicker, widget: string }
+          - { label: "Property — title", name: property_title, widget: string }
+          - label: "Property stats"
+            name: property_stats
+            widget: list
+            fields:
+              - { label: "Value", name: value, widget: string }
+              - { label: "Label", name: label, widget: string }
+          - { label: "Property quote", name: property_quote, widget: text }
+          - { label: "Property quote author", name: property_quote_author, widget: string }
+
+  # ---------------- THE CREED ----------------
+  - name: creed
+    label: "✊ The Creed"
+    files:
+      - name: creed
+        label: "Creed Page"
+        file: "content/creed.json"
+        fields:
+          - { label: "Background photo", name: hero_image, widget: image }
+          - { label: "Small label (kicker)", name: kicker, widget: string }
+          - label: "Creed lines (the cycle)"
+            name: cycle
+            widget: list
+            field: { label: "Line", name: line, widget: string }
+          - { label: "Punch line (gold)", name: punch, widget: string }
+          - { label: "Button label", name: cta_label, widget: string }
+          - { label: "Button link", name: cta_link, widget: string, default: "schedule.html" }
+
+  # ---------------- CONTACT PAGE ----------------
+  - name: contact
+    label: "✉️ Contact Page"
+    files:
+      - name: contact
+        label: "Contact Page"
+        file: "content/contact.json"
+        fields:
+          - { label: "Hero photo", name: hero_image, widget: image }
+          - { label: "Hero title line 1", name: hero_title_line1, widget: string }
+          - { label: "Hero title line 2", name: hero_title_line2, widget: string }
+          - { label: "Hero intro", name: hero_intro, widget: text }
+          - { label: "Form title", name: form_title, widget: string }
+          - { label: "Form topics (dropdown options)", name: form_topics, widget: list }

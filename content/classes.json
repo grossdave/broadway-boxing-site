@@ -1,0 +1,16 @@
+{
+  "page_title": "Find Your Round",
+  "page_intro": "First-timer or fighter, there's a round with your name on it. Real technique, real conditioning, coaches who've been in the ring. Built for the everyday warrior.",
+  "page_hero_image": "assets/img/ring-interior.jpg",
+  "items": [
+    { "title": "Fundamentals", "level": "Beginner", "image": "assets/img/youth-training.jpg", "desc": "The foundation. Stance, guard, footwork, and the four core punches — broken down slow with hands-on coaching. Walk in nervous, walk out throwing straight.", "meta1": "50 Min", "meta2": "Ages 16+", "meta3": "All Welcome" },
+    { "title": "The 12 Rounds", "level": "All Levels", "image": "assets/img/ring-interior.jpg", "desc": "Our signature. Twelve stations — heavy bag, mitts, core, cardio — timed to real fight rounds. The hardest, most addictive 50 minutes in South Central.", "meta1": "50 Min", "meta2": "High Intensity", "meta3": "" },
+    { "title": "Technical & Sparring", "level": "Advanced", "image": "assets/img/gloves.jpg", "desc": "Ring craft with a coach in your corner. Distance, timing, defense, and controlled sparring for members ready to test it. By coach approval.", "meta1": "60 Min", "meta2": "By Approval", "meta3": "" },
+    { "title": "Youth Development", "level": "Ages 7–17", "image": "assets/img/team-belts.jpg", "desc": "The next generation, coming up right. Discipline, respect, and real boxing. Community rates so every kid gets a shot.", "meta1": "60 Min", "meta2": "Community", "meta3": "" },
+    { "title": "Women's Rounds", "level": "All Levels", "image": "assets/img/eastside-portrait.jpg", "desc": "Technique, power, and a room that's got your back. Beginner-friendly boxing and conditioning led by our coaches. Come throw hands.", "meta1": "50 Min", "meta2": "All Levels", "meta3": "" },
+    { "title": "Strength & Conditioning", "level": "All Levels", "image": "assets/img/mentorship.jpg", "desc": "Build the engine behind the boxing. Functional strength, footwork, and gas-tank work that carries into every round and every day.", "meta1": "45 Min", "meta2": "All Levels", "meta3": "" }
+  ],
+  "coaches_kicker": "The Corner",
+  "coaches_title": "Coached By The Block",
+  "coaches_intro": "Real coaches with real records. They'll teach you to box for real — not a cardio class with gloves on."
+}

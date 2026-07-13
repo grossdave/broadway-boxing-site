@@ -1,0 +1,13 @@
+{
+  "hero_image": "assets/img/dsmoke-ring.jpg",
+  "kicker": "The Creed",
+  "cycle": [
+    "Hard times make hard men.",
+    "Hard men make easy times.",
+    "Easy times make soft men.",
+    "Soft men make hard times."
+  ],
+  "punch": "Break the cycle. Boxing makes hard men.",
+  "cta_label": "Book Your First Round",
+  "cta_link": "classes.html#schedule"
+}

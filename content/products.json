@@ -1,0 +1,25 @@
+{
+  "page_hero_image": "assets/img/team-belts.jpg",
+  "page_title": "The First Drop",
+  "page_intro": "Los Angeles rooted, built to last. The hats that started it — plus the heavyweight staples. Boxing culture you can wear anywhere: in the gym, on the street, wherever. Since '77.",
+  "items": [
+    { "id": "cap-la-black", "name": "LA Hand-Sign Snapback — Black", "cat": "Headwear", "price": 42, "badge": "The Drop", "sizes": ["OS"], "shape": "cap", "body": "ink", "accent": "bone", "photo": "" },
+    { "id": "cap-la-dodger", "name": "LA Hand-Sign Snapback — Dodger Blue", "cat": "Headwear", "price": 42, "badge": "", "sizes": ["OS"], "shape": "cap", "body": "dodger", "accent": "bone", "photo": "" },
+    { "id": "cap-la-lakers", "name": "LA Hand-Sign Snapback — Lakers", "cat": "Headwear", "price": 44, "badge": "", "sizes": ["OS"], "shape": "cap", "body": "lakerpurple", "accent": "gold", "photo": "" },
+    { "id": "cap-bulldog-bone", "name": "Bulldog Snapback — Off-White", "cat": "Headwear", "price": 42, "badge": "", "sizes": ["OS"], "shape": "cap", "body": "bone", "accent": "ink", "photo": "" },
+    { "id": "tee-respect", "name": "\"Respect All · Fear None\" Tee", "cat": "Apparel", "price": 44, "badge": "Best Seller", "sizes": ["S","M","L","XL","2XL"], "shape": "tee", "body": "ink", "accent": "bone", "slogan": "Respect All Fear None", "photo": "" },
+    { "id": "tee-chess", "name": "\"Chess With Consequences\" Tee", "cat": "Apparel", "price": 44, "badge": "New", "sizes": ["S","M","L","XL","2XL"], "shape": "tee", "body": "ink", "accent": "bone", "slogan": "Chess With Consequences", "photo": "" },
+    { "id": "tee-life", "name": "\"Boxing Is Like Life\" Tee", "cat": "Apparel", "price": 44, "badge": "", "sizes": ["S","M","L","XL","2XL"], "shape": "tee", "body": "bone", "accent": "ink", "slogan": "Boxing Is Like Life", "photo": "" },
+    { "id": "tee-hhhf", "name": "\"Head, Heart, Hands + Feet\" Tee", "cat": "Apparel", "price": 44, "badge": "", "sizes": ["S","M","L","XL","2XL"], "shape": "tee", "body": "ink", "accent": "dodger", "slogan": "Head Heart Hands Feet", "photo": "" },
+    { "id": "tee-fight", "name": "\"Life's A Fight, Train To Win\" Tee", "cat": "Apparel", "price": 44, "badge": "", "sizes": ["S","M","L","XL","2XL"], "shape": "tee", "body": "ink", "accent": "gold", "slogan": "Life's A Fight Train To Win", "photo": "" },
+    { "id": "hoodie-bone", "name": "Broadway Boxing Hoodie — Bone", "cat": "Apparel", "price": 88, "badge": "", "sizes": ["S","M","L","XL","2XL"], "shape": "hoodie", "body": "bone", "accent": "ink", "photo": "" },
+    { "id": "hoodie-black", "name": "Broadway Boxing Hoodie — Black", "cat": "Apparel", "price": 88, "badge": "", "sizes": ["S","M","L","XL","2XL"], "shape": "hoodie", "body": "ink", "accent": "bone", "photo": "" },
+    { "id": "jacket-bb", "name": "BB Monogram Coach Jacket", "cat": "Apparel", "price": 128, "badge": "New", "sizes": ["S","M","L","XL"], "shape": "jacket", "body": "ink", "accent": "bone", "photo": "" },
+    { "id": "tee-warrior", "name": "Everyday Warrior Tee — Bone", "cat": "Apparel", "price": 44, "badge": "", "sizes": ["S","M","L","XL","2XL"], "shape": "tee", "body": "bone", "accent": "ink", "slogan": "Everyday Warrior", "photo": "" },
+    { "id": "beanie-bulldog", "name": "Bulldog Beanie — Black", "cat": "Headwear", "price": 34, "badge": "", "sizes": ["OS"], "shape": "beanie", "body": "ink", "accent": "bone", "photo": "" },
+    { "id": "gloves-training", "name": "Broadway Training Gloves", "cat": "Gear", "price": 95, "badge": "", "sizes": ["12oz","14oz","16oz"], "shape": "gloves", "body": "red", "accent": "bone", "photo": "" },
+    { "id": "wraps-180", "name": "Hand Wraps — 180in (2pk)", "cat": "Gear", "price": 16, "badge": "", "sizes": ["OS"], "shape": "wraps", "body": "ink", "accent": "red", "photo": "" },
+    { "id": "bag-duffel", "name": "Broadway Gym Duffel", "cat": "Gear", "price": 72, "badge": "", "sizes": ["OS"], "shape": "bag", "body": "ink", "accent": "bone", "photo": "" },
+    { "id": "giftcard", "name": "Digital Gift Card", "cat": "Gift", "price": 50, "badge": "", "sizes": ["$25","$50","$100","$150"], "shape": "giftcard", "body": "ink", "accent": "bone", "photo": "" }
+  ]
+}

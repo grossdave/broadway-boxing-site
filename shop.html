@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Broadway Boxing Gym</title>
+<meta name="description" content="The Broadway Drop. Heavyweight tees, hoodies, coach jackets, gloves, wraps and more. Wear the block — every purchase funds the youth program.">
+<meta property="og:title" content="Shop — Broadway Boxing Gym">
+<meta property="og:description" content="The Broadway Drop. Heavyweight tees, hoodies, coach jackets, gloves, wraps and more. Wear the block — every purchase funds the youth program.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero-community.jpg">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=UnifrakturCook:wght@700&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+
+</head>
+<body data-page="shop.html">
+<header class="hdr">
+  <div class="container hdr-inner">
+    <a href="index.html" class="brand" aria-label="Broadway Boxing Gym home"><img src="assets/img/logo.svg" alt="Broadway Boxing Gym"></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Home</a><a href="story.html">The Gym</a><a href="creed.html">The Creed</a><a href="classes.html">Classes</a><a href="membership.html">Membership</a><a href="shop.html" class="active">Shop</a><a href="contact.html">Contact</a></nav>
+    <div class="hdr-cta">
+      <button class="cart-btn" aria-label="Open bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span>Bag</span><span class="count" aria-live="polite">0</span>
+      </button>
+      <a href="classes.html#schedule" class="btn sm">First Round&#x27;s Free</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" aria-label="Mobile">
+  <a href="index.html">Home</a><a href="story.html">The Gym</a><a href="creed.html">The Creed</a><a href="classes.html">Classes</a><a href="membership.html">Membership</a><a href="shop.html" class="active">Shop</a><a href="contact.html">Contact</a>
+  <div class="m-cta">
+    <a href="classes.html#schedule" class="btn">First Round&#x27;s Free</a>
+    <a href="membership.html" class="btn outline">Membership</a>
+  </div>
+</nav>
+<section class="phero" style="padding-bottom:clamp(30px,5vw,50px)">
+  <div class="phero-media"><img src="assets/img/team-belts.jpg" alt="Broadway team"></div>
+  <div class="container phero-inner" data-reveal>
+    <div class="crumbs"><a href="index.html">Home</a> / <span>Shop</span></div>
+    <h1>The Broadway<br>Drop</h1>
+    <p>Los Angeles rooted, built to last. The hats that started it — plus the heavyweight staples. Boxing culture you can wear anywhere: in the gym, on the street, wherever. Since &#x27;77.</p>
+  </div>
+</section>
+<section class="section" style="padding-top:clamp(40px,6vw,70px)">
+  <div class="container">
+    <div class="filters" id="shopFilters" data-reveal></div>
+    <div class="shop-grid" id="shopGrid" data-reveal></div>
+  </div>
+</section>
+<section class="section tight ink2">
+  <div class="container text-center" data-reveal style="max-width:640px">
+    <span class="kicker center" style="justify-content:center">Ships From The Block</span>
+    <h2 class="mt-s" style="font-size:clamp(1.8rem,4.5vw,2.8rem)">Free Local Pickup</h2>
+    <p class="mt-s">Order online and grab it at the front desk, or we'll ship anywhere in the US. Members save up to 20% on everything in the shop.</p>
+    <a href="membership.html" class="btn mt-m">Become A Member <span class="arw">→</span></a>
+  </div>
+</section>
+<div class="overlay" id="cartOverlay"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Shopping bag">
+  <div class="drawer-hd">
+    <h3>Your Bag</h3>
+    <button class="drawer-close" id="cartClose" aria-label="Close bag">✕</button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-ft">
+    <div class="cart-total"><span class="t-lbl">Subtotal</span><span class="t-amt" id="cartTotal">$0.00</span></div>
+    <p class="note">Shipping &amp; tax calculated at checkout. Free local pickup at the gym.</p>
+    <button class="btn block lg" id="checkoutBtn" disabled>Checkout</button>
+  </div>
+</aside>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="fbrand">
+        <img src="assets/img/logo.svg" alt="Broadway Boxing Gym">
+        <p>South Central&#x27;s fight gym, est. 1977. Real ring, real coaches, real work. Homegrown, and here to stay.</p>
+        <div style="display:flex;align-items:center;gap:14px;margin-top:20px">
+          <span class="la-hand" style="width:46px;color:var(--bone)" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none"><g stroke="currentColor" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"><path d="M58 40 L58 152 L120 152"/><path d="M120 154 L143 52 L166 154"/><path d="M128 116 L158 116"/></g></svg></span>
+          <span class="la la-script" style="font-size:1.7rem;color:var(--bone-dim)">Los Angeles</span>
+        </div>
+        <div class="socials"><a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://youtube.com" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 8.4a3 3 0 00-2.1-2.1C18 5.8 12 5.8 12 5.8s-6 0-7.9.5A3 3 0 002 8.4 31 31 0 001.6 12 31 31 0 002 15.6a3 3 0 002.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 002.1-2.1A31 31 0 0022.4 12 31 31 0 0022 8.4z"/><path d="M10 15l5-3-5-3z" fill="currentColor"/></svg></a><a href="https://tiktok.com" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3v3.2a5.8 5.8 0 004 1.6v3a8.7 8.7 0 01-4-1v5.7A6.5 6.5 0 118.4 9v3.1A3.4 3.4 0 1013 15V3z"/></svg></a><a href="https://x.com" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7 8 8.2 12h-6.4l-5-6.6L6 22H3l7.5-8.6L2.5 2h6.6l4.5 6zM17.8 20h1.7L8.3 3.8H6.5z"/></svg></a></div>
+      </div>
+      <div class="fcol">
+        <h4>Train</h4>
+        <a href="classes.html">Classes</a>
+        <a href="classes.html#schedule">Schedule</a>
+        <a href="membership.html">Membership</a>
+        <a href="classes.html#coaches">Coaches</a>
+        <a href="classes.html#schedule">First Round&#x27;s Free</a>
+      </div>
+      <div class="fcol">
+        <h4>The Gym</h4>
+        <a href="story.html">Our Story</a>
+        <a href="story.html#culture">The Culture</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html#visit">Visit Us</a>
+      </div>
+      <div class="fcol newsletter">
+        <h4>Join The List</h4>
+        <p style="font-size:.9rem;margin-bottom:16px">Drops, fight nights, and community events. No spam, just the block.</p>
+        <form data-newsletter>
+          <input type="email" placeholder="Your email" required aria-label="Email">
+          <button class="btn block sm" type="submit">Sign Up</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> Broadway Boxing Gym · 10730 S Broadway, Los Angeles, CA 90061</span>
+      <span><a href="contact.html">Privacy</a> · <a href="contact.html">Terms</a> · Built with pride in South Central</span>
+    </div>
+  </div>
+</footer>
+<script>window.BBG_DATA={"products": [{"id": "cap-la-black", "name": "LA Hand-Sign Snapback — Black", "cat": "Headwear", "price": 42, "badge": "The Drop", "sizes": ["OS"], "shape": "cap", "body": "ink", "accent": "bone", "photo": ""}, {"id": "cap-la-dodger", "name": "LA Hand-Sign Snapback — Dodger Blue", "cat": "Headwear", "price": 42, "badge": "", "sizes": ["OS"], "shape": "cap", "body": "dodger", "accent": "bone", "photo": ""}, {"id": "cap-la-lakers", "name": "LA Hand-Sign Snapback — Lakers", "cat": "Headwear", "price": 44, "badge": "", "sizes": ["OS"], "shape": "cap", "body": "lakerpurple", "accent": "gold", "photo": ""}, {"id": "cap-bulldog-bone", "name": "Bulldog Snapback — Off-White", "cat": "Headwear", "price": 42, "badge": "", "sizes": ["OS"], "shape": "cap", "body": "bone", "accent": "ink", "photo": ""}, {"id": "tee-respect", "name": "\"Respect All · Fear None\" Tee", "cat": "Apparel", "price": 44, "badge": "Best Seller", "sizes": ["S", "M", "L", "XL", "2XL"], "shape": "tee", "body": "ink", "accent": "bone", "slogan": "Respect All Fear None", "photo": ""}, {"id": "tee-chess", "name": "\"Chess With Consequences\" Tee", "cat": "Apparel", "price": 44, "badge": "New", "sizes": ["S", "M", "L", "XL", "2XL"], "shape": "tee", "body": "ink", "accent": "bone", "slogan": "Chess With Consequences", "photo": ""}, {"id": "tee-life", "name": "\"Boxing Is Like Life\" Tee", "cat": "Apparel", "price": 44, "badge": "", "sizes": ["S", "M", "L", "XL", "2XL"], "shape": "tee", "body": "bone", "accent": "ink", "slogan": "Boxing Is Like Life", "photo": ""}, {"id": "tee-hhhf", "name": "\"Head, Heart, Hands + Feet\" Tee", "cat": "Apparel", "price": 44, "badge": "", "sizes": ["S", "M", "L", "XL", "2XL"], "shape": "tee", "body": "ink", "accent": "dodger", "slogan": "Head Heart Hands Feet", "photo": ""}, {"id": "tee-fight", "name": "\"Life's A Fight, Train To Win\" Tee", "cat": "Apparel", "price": 44, "badge": "", "sizes": ["S", "M", "L", "XL", "2XL"], "shape": "tee", "body": "ink", "accent": "gold", "slogan": "Life's A Fight Train To Win", "photo": ""}, {"id": "hoodie-bone", "name": "Broadway Boxing Hoodie — Bone", "cat": "Apparel", "price": 88, "badge": "", "sizes": ["S", "M", "L", "XL", "2XL"], "shape": "hoodie", "body": "bone", "accent": "ink", "photo": ""}, {"id": "hoodie-black", "name": "Broadway Boxing Hoodie — Black", "cat": "Apparel", "price": 88, "badge": "", "sizes": ["S", "M", "L", "XL", "2XL"], "shape": "hoodie", "body": "ink", "accent": "bone", "photo": ""}, {"id": "jacket-bb", "name": "BB Monogram Coach Jacket", "cat": "Apparel", "price": 128, "badge": "New", "sizes": ["S", "M", "L", "XL"], "shape": "jacket", "body": "ink", "accent": "bone", "photo": ""}, {"id": "tee-warrior", "name": "Everyday Warrior Tee — Bone", "cat": "Apparel", "price": 44, "badge": "", "sizes": ["S", "M", "L", "XL", "2XL"], "shape": "tee", "body": "bone", "accent": "ink", "slogan": "Everyday Warrior", "photo": ""}, {"id": "beanie-bulldog", "name": "Bulldog Beanie — Black", "cat": "Headwear", "price": 34, "badge": "", "sizes": ["OS"], "shape": "beanie", "body": "ink", "accent": "bone", "photo": ""}, {"id": "gloves-training", "name": "Broadway Training Gloves", "cat": "Gear", "price": 95, "badge": "", "sizes": ["12oz", "14oz", "16oz"], "shape": "gloves", "body": "red", "accent": "bone", "photo": ""}, {"id": "wraps-180", "name": "Hand Wraps — 180in (2pk)", "cat": "Gear", "price": 16, "badge": "", "sizes": ["OS"], "shape": "wraps", "body": "ink", "accent": "red", "photo": ""}, {"id": "bag-duffel", "name": "Broadway Gym Duffel", "cat": "Gear", "price": 72, "badge": "", "sizes": ["OS"], "shape": "bag", "body": "ink", "accent": "bone", "photo": ""}, {"id": "giftcard", "name": "Digital Gift Card", "cat": "Gift", "price": 50, "badge": "", "sizes": ["$25", "$50", "$100", "$150"], "shape": "giftcard", "body": "ink", "accent": "bone", "photo": ""}]};</script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/shop.js"></script>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>if(window.netlifyIdentity){window.netlifyIdentity.on("init",u=>{if(!u){window.netlifyIdentity.on("login",()=>{document.location.href="/admin/";});}});}</script>
+</body>
+</html>

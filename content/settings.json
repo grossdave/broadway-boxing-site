@@ -1,0 +1,31 @@
+{
+  "brand_name": "Broadway Boxing Gym",
+  "tagline": "Homegrown Boxing Club · South Central",
+  "phone_display": "(323) 755-9016",
+  "phone_link": "+13237559016",
+  "email": "hello@broadwayboxing.la",
+  "address_line1": "10730 S Broadway",
+  "address_line2": "Los Angeles, CA 90061",
+  "map_query": "10730 S Broadway Los Angeles CA 90061",
+  "footer_blurb": "South Central's fight gym, est. 1977. Real ring, real coaches, real work. Homegrown, and here to stay.",
+  "free_class_label": "First Round's Free",
+  "hours": [
+    { "days": "Mon – Fri", "time": "5:00 AM – 9:00 PM" },
+    { "days": "Saturday", "time": "7:00 AM – 5:00 PM" },
+    { "days": "Sunday", "time": "8:00 AM – 2:00 PM" }
+  ],
+  "socials": {
+    "instagram": "https://instagram.com",
+    "youtube": "https://youtube.com",
+    "tiktok": "https://tiktok.com",
+    "x": "https://x.com"
+  },
+  "marquee": [
+    "Homegrown Boxing Club",
+    "South Central, L.A.",
+    "Est. 1977",
+    "Dodger Blue · Lakers Gold",
+    "Hands Up · Lace Up",
+    "10730 S Broadway"
+  ]
+}

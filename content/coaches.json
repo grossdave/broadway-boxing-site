@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "name": "Head Coach", "role": "Head Trainer", "record": "Pro & amateur development · 20+ yrs on Broadway", "initials": "HC", "tone": "gold", "photo": "" },
+    { "name": "Youth Coach", "role": "Youth Development", "record": "Mentorship, fundamentals & discipline for ages 7–17", "initials": "YD", "tone": "blue", "photo": "" },
+    { "name": "Strength Coach", "role": "Conditioning", "record": "The 12 Rounds architect · strength & footwork", "initials": "SC", "tone": "dark", "photo": "" }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "hero_image": "assets/img/storefront-wide.jpg",
+  "hero_title_line1": "On Broadway",
+  "hero_title_line2": "Since '77",
+  "hero_intro": "Authentic ain't the word. Broadway Boxing opened on 108th & Broadway in 1977. Ups, downs, ownership changes, a Covid closure — we're still here. And we'll still be here, teaching anyone who walks through the door how to use their hands to get more out of life.",
+
+  "eastside_kicker": "Los Angeles Rooted",
+  "eastside_title": "The East Side Raised Us",
+  "eastside_body1": "Broadway's been on the East Side since 1977 — through everything. It's where fighters got their start and where the block always had a home. This is the East Side. This is home.",
+  "eastside_body2": "Discipline. Respect. Resilience. That's not a poster on the wall — it's how the room runs. In the gym, on the street, anywhere.",
+  "eastside_image": "assets/img/eastside-portrait.jpg",
+
+  "mecca_kicker": "Grit & Soul",
+  "mecca_title": "Born & Raised In South Central",
+  "mecca_body1": "Champions were made on these bags. So were rappers, hustlers, and legends. Broadway is where boxing and the culture have always shared a corner — a homegrown boxing club, straight out the neighborhood.",
+  "mecca_body2": "Two-time Grammy nominee D Smoke put 15 years in this room. G Perico reps it. Big Boy's in the building. This is where the city trains — and where it hangs.",
+  "mecca_image": "assets/img/youth-training.jpg",
+
+  "vision_kicker": "One Roof",
+  "vision_title": "Under One Roof",
+  "vision_intro": "Broadway isn't just where you train. It's a whole scene under one roof — music, sport, and street, same block.",
+  "vision_cards": [
+    { "title": "The Ring", "body": "Real boxing, real coaches, and a ring that's made champions. A wall of bags that never quits. Come learn to actually throw hands." },
+    { "title": "The Culture", "body": "Artists, athletes, and tastemakers post up here. Fight nights, listening sessions, the barber's chair, cold-pressed at the bar. You never know who's on the next bag." },
+    { "title": "The Drop", "body": "Los Angeles rooted, built to last. The first capsule dropped — hats, heavyweight staples, gear you'll rock anywhere. Respect all, fear none." }
+  ],
+
+  "founders_kicker": "In The Building",
+  "founders_title": "The Culture's In The Corner",
+  "founders_intro": "Not celebrity branding slapped on a logo. Real people who pull up, put in work, and put their name on this room.",
+  "founders_image": "assets/img/founders.jpg",
+  "founders": [
+    { "name": "D Smoke", "role": "Grammy-Nominated Artist · Inglewood", "bio": "Fifteen years a member of this room. Rapper, teacher, two-time Grammy nominee — living proof of what Broadway builds." },
+    { "name": "G Perico", "role": "Artist · South Central", "bio": "East Side to the core. G came up right around the corner and reps Broadway everywhere he goes." },
+    { "name": "Big Boy", "role": "LA Radio Royalty", "bio": "The biggest voice in Los Angeles radio. If it's moving in the city, Big Boy's on it — and he's on Broadway." },
+    { "name": "David Gross", "role": "The Operator · Crenshaw", "bio": "The Crenshaw native who brought Broadway back and keeps the doors open. Ownership, done right." }
+  ],
+
+  "property_kicker": "Pull Up",
+  "property_title": "Find Us On Broadway",
+  "property_stats": [
+    { "value": "10730", "label": "S Broadway, LA" },
+    { "value": "7", "label": "Days A Week" },
+    { "value": "All", "label": "Levels Welcome" },
+    { "value": "Free", "label": "First Round" }
+  ],
+  "property_quote": "Respect all. Fear none.",
+  "property_quote_author": "Broadway Boxing · Est. 1977"
+}

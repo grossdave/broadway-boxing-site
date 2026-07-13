@@ -1,0 +1,78 @@
+{
+  "page_hero_image": "assets/img/dsmoke-ring.jpg",
+  "page_title": "Book Your Class",
+  "page_intro": "The weekly run. Filter by class or day, grab your spot, and pull up. First round's always free.",
+  "types": {
+    "fund": { "label": "Fundamentals", "tag": "" },
+    "rounds": { "label": "The 12 Rounds", "tag": "" },
+    "spar": { "label": "Technical & Sparring", "tag": "" },
+    "youth": { "label": "Youth Development", "tag": "youth" },
+    "women": { "label": "Women's Rounds", "tag": "womens" },
+    "strength": { "label": "Strength & Cond.", "tag": "" },
+    "open": { "label": "Open Gym", "tag": "open" }
+  },
+  "week": {
+    "Mon": [
+      { "t": "6:00", "ap": "AM", "type": "rounds", "coach": "Coach Ruiz", "spots": 4 },
+      { "t": "7:00", "ap": "AM", "type": "fund", "coach": "Coach Marsh", "spots": 9 },
+      { "t": "9:00", "ap": "AM", "type": "open", "coach": "Staffed", "spots": 20 },
+      { "t": "12:00", "ap": "PM", "type": "rounds", "coach": "Coach Ruiz", "spots": 2 },
+      { "t": "4:00", "ap": "PM", "type": "youth", "coach": "Coach Dee", "spots": 12 },
+      { "t": "6:00", "ap": "PM", "type": "fund", "coach": "Coach Marsh", "spots": 7 },
+      { "t": "7:00", "ap": "PM", "type": "spar", "coach": "Head Coach", "spots": 3 },
+      { "t": "8:00", "ap": "PM", "type": "strength", "coach": "Coach V", "spots": 10 }
+    ],
+    "Tue": [
+      { "t": "6:00", "ap": "AM", "type": "strength", "coach": "Coach V", "spots": 8 },
+      { "t": "7:00", "ap": "AM", "type": "rounds", "coach": "Coach Ruiz", "spots": 6 },
+      { "t": "9:00", "ap": "AM", "type": "open", "coach": "Staffed", "spots": 20 },
+      { "t": "12:00", "ap": "PM", "type": "fund", "coach": "Coach Marsh", "spots": 5 },
+      { "t": "4:00", "ap": "PM", "type": "youth", "coach": "Coach Dee", "spots": 10 },
+      { "t": "6:00", "ap": "PM", "type": "women", "coach": "Coach Nia", "spots": 8 },
+      { "t": "7:00", "ap": "PM", "type": "rounds", "coach": "Coach Ruiz", "spots": 1 },
+      { "t": "8:00", "ap": "PM", "type": "spar", "coach": "Head Coach", "spots": 4 }
+    ],
+    "Wed": [
+      { "t": "6:00", "ap": "AM", "type": "rounds", "coach": "Coach Ruiz", "spots": 4 },
+      { "t": "7:00", "ap": "AM", "type": "fund", "coach": "Coach Marsh", "spots": 9 },
+      { "t": "9:00", "ap": "AM", "type": "open", "coach": "Staffed", "spots": 20 },
+      { "t": "12:00", "ap": "PM", "type": "rounds", "coach": "Coach Ruiz", "spots": 2 },
+      { "t": "4:00", "ap": "PM", "type": "youth", "coach": "Coach Dee", "spots": 12 },
+      { "t": "6:00", "ap": "PM", "type": "fund", "coach": "Coach Marsh", "spots": 7 },
+      { "t": "7:00", "ap": "PM", "type": "spar", "coach": "Head Coach", "spots": 3 },
+      { "t": "8:00", "ap": "PM", "type": "strength", "coach": "Coach V", "spots": 10 }
+    ],
+    "Thu": [
+      { "t": "6:00", "ap": "AM", "type": "strength", "coach": "Coach V", "spots": 8 },
+      { "t": "7:00", "ap": "AM", "type": "rounds", "coach": "Coach Ruiz", "spots": 6 },
+      { "t": "9:00", "ap": "AM", "type": "open", "coach": "Staffed", "spots": 20 },
+      { "t": "12:00", "ap": "PM", "type": "fund", "coach": "Coach Marsh", "spots": 5 },
+      { "t": "4:00", "ap": "PM", "type": "youth", "coach": "Coach Dee", "spots": 10 },
+      { "t": "6:00", "ap": "PM", "type": "women", "coach": "Coach Nia", "spots": 8 },
+      { "t": "7:00", "ap": "PM", "type": "rounds", "coach": "Coach Ruiz", "spots": 1 },
+      { "t": "8:00", "ap": "PM", "type": "spar", "coach": "Head Coach", "spots": 4 }
+    ],
+    "Fri": [
+      { "t": "6:00", "ap": "AM", "type": "rounds", "coach": "Coach Ruiz", "spots": 4 },
+      { "t": "7:00", "ap": "AM", "type": "fund", "coach": "Coach Marsh", "spots": 9 },
+      { "t": "9:00", "ap": "AM", "type": "open", "coach": "Staffed", "spots": 20 },
+      { "t": "12:00", "ap": "PM", "type": "rounds", "coach": "Coach Ruiz", "spots": 2 },
+      { "t": "4:00", "ap": "PM", "type": "youth", "coach": "Coach Dee", "spots": 12 },
+      { "t": "6:00", "ap": "PM", "type": "fund", "coach": "Coach Marsh", "spots": 7 },
+      { "t": "7:00", "ap": "PM", "type": "spar", "coach": "Head Coach", "spots": 3 },
+      { "t": "8:00", "ap": "PM", "type": "strength", "coach": "Coach V", "spots": 10 }
+    ],
+    "Sat": [
+      { "t": "8:00", "ap": "AM", "type": "rounds", "coach": "Coach Ruiz", "spots": 6 },
+      { "t": "9:30", "ap": "AM", "type": "fund", "coach": "Coach Marsh", "spots": 10 },
+      { "t": "11:00", "ap": "AM", "type": "youth", "coach": "Coach Dee", "spots": 14 },
+      { "t": "12:30", "ap": "PM", "type": "women", "coach": "Coach Nia", "spots": 9 },
+      { "t": "2:00", "ap": "PM", "type": "open", "coach": "Staffed", "spots": 20 }
+    ],
+    "Sun": [
+      { "t": "9:00", "ap": "AM", "type": "rounds", "coach": "Coach Ruiz", "spots": 8 },
+      { "t": "10:30", "ap": "AM", "type": "fund", "coach": "Coach Marsh", "spots": 11 },
+      { "t": "12:00", "ap": "PM", "type": "open", "coach": "Staffed", "spots": 20 }
+    ]
+  }
+}

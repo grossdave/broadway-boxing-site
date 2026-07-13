@@ -1,0 +1,32 @@
+{
+  "page_hero_image": "assets/img/champions-indoor.jpg",
+  "page_title": "Get In The Gym",
+  "page_intro": "Month-to-month. No contracts, no sign-up fee, no catch. Pull up, pick your lane, put in work. First round's free.",
+  "plans": [
+    { "name": "Open Gym", "price": "75", "period": "/mo", "desc": "Your hours, your work. Full run of the bags and the floor.", "featured": false,
+      "features": ["Unlimited open-gym access", "Heavy bags, speed bags, floor", "Member shop discounts"] },
+    { "name": "4 Classes", "price": "99", "period": "/mo", "desc": "Four coached rounds a month. Build the habit.", "featured": false,
+      "features": ["4 coached classes / month", "All class types included", "Open gym on class days"] },
+    { "name": "8 Classes", "price": "179", "period": "/mo", "desc": "Twice a week, locked in. Where it clicks.", "featured": true,
+      "features": ["8 coached classes / month", "All class types + priority booking", "Unlimited open gym", "15% off all merch"] },
+    { "name": "Unlimited", "price": "249", "period": "/mo", "desc": "Every class, every day. Basically move in.", "featured": false,
+      "features": ["Unlimited classes & open gym", "Priority booking + guest passes", "1 free private / month", "20% off all merch"] }
+  ],
+  "dropin_price": "25",
+  "dropin_desc": "Passing through? One class, no strings.",
+  "youth_label": "Community",
+  "youth_desc": "The next generation, coming up right. Community rates so every kid gets a shot.",
+  "includes_kicker": "The Perks",
+  "includes_title": "What You Get",
+  "includes": [
+    { "title": "Real Coaching", "body": "Hands-on from coaches with real records. Never a cardio class with gloves on — actual boxing." },
+    { "title": "The Scene", "body": "Fight nights, member events, the barber, artists in the building. You're joining the room, not a franchise." },
+    { "title": "Member Perks", "body": "Merch discounts, guest passes, and first dibs on drops and events. Respect all, fear none." }
+  ],
+  "faqs": [
+    { "q": "Is there a contract or sign-up fee?", "a": "Nope. No contracts, no sign-up fee. Month-to-month — stay because you love the room, not because you're locked in." },
+    { "q": "Can I freeze my membership?", "a": "Yeah. Freeze up to 3 months a year for travel, injury, or life. Just tell the front desk." },
+    { "q": "Do you have youth or community rates?", "a": "We do. Youth runs on community pricing so every kid gets a shot. Pull up or reach out and we'll sort you out." },
+    { "q": "What if I've never boxed before?", "a": "Most of the room started with zero experience. First round's free, and Fundamentals takes you from never-thrown-a-punch to holding your own." }
+  ]
+}

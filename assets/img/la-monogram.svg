@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-label="L.A.">
+  <!-- Interlocking L·A monogram (Dodgers-style) -->
+  <g stroke="currentColor" stroke-width="19" stroke-linecap="round" stroke-linejoin="round">
+    <!-- L -->
+    <path d="M58 40 L58 152 L120 152"/>
+    <!-- A (overlapping the L) -->
+    <path d="M120 154 L143 52 L166 154"/>
+    <path d="M128 116 L158 116"/>
+  </g>
+</svg>
